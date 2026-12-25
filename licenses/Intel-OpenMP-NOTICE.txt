@@ -1,0 +1,8 @@
+Intel(R) OpenMP* Runtime Library
+Copyright (C) 1997-2025, Intel Corporation. All rights reserved.
+
+The libiomp5md.dll and libiompstubs5md.dll files in the VISTA3D runtime supplied with the full installer match the Intel redistributable package byte for byte.
+https://www.nuget.org/packages/intelopenmp.redist.win/2025.3.2.833
+
+The Intel license and third-party notices accompany this distribution. The oneTBB notice referenced by the OpenMP third-party notices is available with the Intel oneTBB redistributable.
+https://www.nuget.org/packages/inteltbb.redist.win/2022.3.0.380

@@ -13,4 +13,4 @@ Vulkan CT 查看与肺部复核工具，随包提供两份合成病例。用于�
 
 全功能版要求 Windows 11 x64 和支持 Vulkan 的显卡驱动。VISTA3D 另需支持 CUDA 12.8 的 NVIDIA GPU 和驱动。Setup 暂未签名。每个附件的 SHA-256 见 Release，第三方许可随安装介质提供。
 
-VISTA3D 模型权重由 NVIDIA Corporation 按 NVIDIA Open Model License 提供。完整许可随安装介质附带。CUDA 和 cuDNN 运行时随软件提供，供该应用使用。[NVIDIA Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/)
+VISTA3D 模型权重由 NVIDIA Corporation 按 NVIDIA Open Model License 提供。CUDA 和 cuDNN 运行时随软件提供，供该应用使用。完整模型许可和 Intel OpenMP 许可也可以在下载仓库查看。[第三方许可和声明](licenses/)

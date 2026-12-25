@@ -1,0 +1,6 @@
+VISTA3D model weights
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+NVIDIA NV-Segment-CT checkpoint: model_monai1.3.pt
+SHA-256: 889042ab37dbb9f9b2467e4a91654fb3b56482b74b98d315fc89026ab1570af8
+VISTA3D source: Project MONAI, Apache License 2.0, see licenses/.
+CPython notices: python/LICENSE.txt. Third-party Python package notices: deps/*.dist-info/.
