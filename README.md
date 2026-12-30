@@ -4,6 +4,16 @@
 
 Vulkan CT 查看与肺部复核工具，随包提供两份合成病例。用于软件演示和研究体验，请勿用于临床诊断。
 
+## 100 秒看懂 CT 分割复核
+
+这是一款离线运行的 Windows 桌面工具。打开一套真实胸部 CT，自动标出肺叶与气道，再从 3D 定位到原始切面，做局部修正并保存。视频最后演示如何把结果导出成 HTML 报告和病例 ZIP。
+
+普通话配音 · 首页预览为 1080p · [下载 4K UHD 原片（45 MB）](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.0-rc1/VulkanMedicalVolumeViewer-v1.0-Product-Intro-4K-zh-CN.mp4)
+
+https://github.com/user-attachments/assets/e45b0f02-6bc7-4452-aa0e-8822777a96ae
+
+演示使用公开的 NLST-110494 基线 CT。[NLST 数据来源](https://doi.org/10.7937/TCIA.HMQ8-J677) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ## v1.0 Windows x64 离线候选版下载
 
 - **轻量免安装版**。下载 [轻量 ZIP](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.0-rc1/VulkanMedicalVolumeViewer-v1.0-win-x64-lung-review.zip)，解压后双击 Launch-Demo.cmd。
