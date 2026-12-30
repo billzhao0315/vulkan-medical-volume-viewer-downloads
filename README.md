@@ -10,8 +10,6 @@ Vulkan CT 查看与肺部复核工具，随包提供两份合成病例。用于�
 
 https://github.com/user-attachments/assets/58fc07c3-4acf-4402-9d69-189660d8909d
 
-[打开视频](https://github.com/user-attachments/assets/58fc07c3-4acf-4402-9d69-189660d8909d)
-
 - **00:05** 启动、三切面和 3D 查看
 - **00:26** 手工分割、撤销重做和 Ctrl 拾取
 - **01:07** 多病例工作台与肺叶、气道双层复核
