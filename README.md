@@ -1,8 +1,14 @@
 # Vulkan Medical Volume Viewer · Downloads
 
-[下载 v1.0 Windows x64 离线候选版](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/tag/v1.0-rc1) · [下载 v0.9 Windows x64](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/tag/v0.9) · [All releases](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases)
+[下载 v1.2 气道差异复核试用 ZIP](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.2/VulkanMedicalVolumeViewer-v1.2-win-x64-lung-review.zip) · [v1.2 发布说明](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/tag/v1.2) · [所有版本](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases)
 
-Vulkan CT 查看与肺部复核工具，随包提供两份合成病例。用于软件演示和研究体验，请勿用于临床诊断。
+Vulkan CT 查看与肺部复核工具。用于软件演示和研究体验，请勿用于临床诊断。
+
+## v1.2 气道差异复核试用
+
+在 Windows x64 上完整解压 ZIP，双击 `Launch-Demo.cmd`，再按 `START-HERE.html` 打开合成复核。在 **Cases** 导入随包的 `Airway-Candidate.dcm`，逐区定位、采纳或保留改动。保存后可重开继续，并交付含区域证据的 HTML、DICOM SEG 和病例 ZIP。体验使用预置遮罩，需要支持 Vulkan 的显卡驱动。 [SHA-256 清单](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.2/SHA256SUMS.txt)
+
+需要随包提供自动分割模型时，可使用下面的 v1.0 肺部模型安装版或 v0.9 全功能安装版。
 
 ## 100 秒看懂 CT 分割复核
 
