@@ -1,8 +1,22 @@
 # Vulkan Medical Volume Viewer · Downloads
 
-[下载 v0.9 Windows x64](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/tag/v0.9) · [All releases](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases)
+[下载 v1.0 Windows x64 离线候选版](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/tag/v1.0-rc1) · [下载 v0.9 Windows x64](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/tag/v0.9) · [All releases](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases)
 
 Vulkan CT 查看与肺部复核工具，随包提供两份合成病例。用于软件演示和研究体验，请勿用于临床诊断。
+
+## v1.0 Windows x64 离线候选版下载
+
+- **轻量免安装版**。下载 [轻量 ZIP](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.0-rc1/VulkanMedicalVolumeViewer-v1.0-win-x64-lung-review.zip)，解压后双击 Launch-Demo.cmd。
+- **肺部模型安装版**。下载 [单文件安装器](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.0-rc1/VulkanMedicalVolumeViewer-v1.0-win-x64-lung-models-Setup.exe)，安装后从开始菜单打开 Vulkan Medical Volume Viewer v1.0 Candidate。R231、TotalSegmentator 五肺叶和气道模型随包。
+- 两种包都从包内 START-HERE.html 开始，使用合成病例练习。[SHA-256 清单](https://github.com/billzhao0315/vulkan-medical-volume-viewer-downloads/releases/download/v1.0-rc1/SHA256SUMS.txt)
+
+## 真实 CT 分割与气道修正
+
+使用 NLST-110494 的基线序列实录双层推理、三切面和 3D 预览、邻层检查与局部修正。复核选中的孤立模型片段后，示例移除了 82 个气道体素，肺叶遮罩保持一致。
+
+https://github.com/user-attachments/assets/de81a42f-00d6-48ea-a875-32cd4f277fa3
+
+数据来自 National Lung Screening Trial Research Team (2013)，Data from the National Lung Screening Trial (NLST)，The Cancer Imaging Archive，经 NCI Imaging Data Commons 获取。[数据集 DOI](https://doi.org/10.7937/TCIA.HMQ8-J677) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [TCIA 数据使用政策](https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/)
 
 ## v1.0 Windows x64 离线候选版演示
 
